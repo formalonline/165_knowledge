@@ -1,10 +1,10 @@
 # 涉詐網站資料摘要
 
-更新時間：2026-11-30 17:30:02 +0800
+更新時間：2026-12-02 01:02:33 +0800
 
 資料來源：政府資料開放平臺 165反詐騙諮詢專線_遭停止解析涉詐網站
 
-目前攔阻解析總網域筆數：96697 筆
+目前攔阻解析總網域筆數：105884 筆
 
 ## 使用提醒
 
@@ -69,6 +69,7 @@
 - `01a91zk-mqjlb.miiiono.store` (資訊服務)
 - `01chiick.shop` (電子商務)
 - `01fanglve.shop` (電子商務)
+- `01jenny.autos` (資訊服務)
 - `01ouwe.com` (金融保險)
 - `01salt.shop` (電子商務)
 - `01ub539.utfobn.shop` (金融保險)
@@ -88,6 +89,8 @@
 - `0296a3c9.gz41uq7m.top` (金融保險)
 - `02annoy.shop` (電子商務)
 - `02bike.shop` (電子商務)
+- `02jfdosou-9rj.fubere.store` (資訊服務)
+- `02nosleep.shop` (資訊服務)
 - `02ttrd.com` (資訊服務)
 - `03.bullionve.shop` (金融保險)
 - `03.cheaps1224.shop` (金融保險)
@@ -109,9 +112,6 @@
 - `03ub539.utfobn.shop` (金融保險)
 - `03xx539.xwyzz.store` (金融保險)
 - `03zebrax.shop` (電子商務)
-- `0491a63695d245a424a1b2e2f7491849.word1018.shop` (金融保險)
-- `04joyous.shop` (電子商務)
-- `04pipelove.shop` (電子商務)
 
 ## 📄 資料授權與引用
 
