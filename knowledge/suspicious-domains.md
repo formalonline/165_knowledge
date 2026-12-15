@@ -1,10 +1,10 @@
 # 涉詐網站資料摘要
 
-更新時間：2026-12-14 23:17:49 +0800
+更新時間：2026-12-16 04:01:25 +0800
 
 資料來源：政府資料開放平臺 165反詐騙諮詢專線_遭停止解析涉詐網站
 
-目前攔阻解析總網域筆數：57814 筆
+目前攔阻解析總網域筆數：105884 筆
 
 ## 使用提醒
 
@@ -38,6 +38,7 @@
 - `000.word1018.shop` (金融保險)
 - `00000twqh.com` (金融保險)
 - `0001.goodplay.asia` (抽獎博弈)
+- `0008tk.top` (金融保險)
 - `0019.com.tw` (醫療保健)
 - `001jjdkf.com` (金融保險)
 - `01.bullionve.shop` (金融保險)
@@ -64,10 +65,15 @@
 - `010.small1006.shop` (金融保險)
 - `010.trans1017.shop` (金融保險)
 - `010.word1018.shop` (金融保險)
+- `0126irg.shop` (金融保險)
+- `01a91zk-mqjlb.miiiono.store` (資訊服務)
 - `01chiick.shop` (電子商務)
 - `01fanglve.shop` (電子商務)
+- `01jenny.autos` (資訊服務)
 - `01ouwe.com` (金融保險)
 - `01salt.shop` (電子商務)
+- `01ub539.utfobn.shop` (金融保險)
+- `01xx539.xwyzz.store` (金融保險)
 - `02.bullionve.shop` (金融保險)
 - `02.cheaps1224.shop` (金融保險)
 - `02.dashdeexj.com` (金融保險)
@@ -83,6 +89,8 @@
 - `0296a3c9.gz41uq7m.top` (金融保險)
 - `02annoy.shop` (電子商務)
 - `02bike.shop` (電子商務)
+- `02jfdosou-9rj.fubere.store` (資訊服務)
+- `02nosleep.shop` (資訊服務)
 - `02ttrd.com` (資訊服務)
 - `03.bullionve.shop` (金融保險)
 - `03.cheaps1224.shop` (金融保險)
@@ -96,22 +104,14 @@
 - `03.small1006.shop` (金融保險)
 - `03.trans1017.shop` (金融保險)
 - `03.word1018.shop` (金融保險)
+- `0331.com.tw` (金融保險)
+- `03a34250be6f08e5705ab3fa929744a5.0126irg.shop` (金融保險)
+- `03bigx5js.3rxrsbr96.com` (金融保險)
 - `03exxert.shop` (電子商務)
 - `03kujf.com` (金融保險)
 - `03ub539.utfobn.shop` (金融保險)
+- `03xx539.xwyzz.store` (金融保險)
 - `03zebrax.shop` (電子商務)
-- `0491a63695d245a424a1b2e2f7491849.word1018.shop` (金融保險)
-- `04joyous.shop` (電子商務)
-- `04pipelove.shop` (電子商務)
-- `04tumg.atoms.world` (金融保險)
-- `058fu.com` (金融保險)
-- `05milk.shop` (電子商務)
-- `05sdjf.top` (電子商務)
-- `06flock.shop` (電子商務)
-- `06lewd.shop` (電子商務)
-- `07berserk.shop` (電子商務)
-- `088gloadsh.vip` (金融保險)
-- `08framexxl.shop` (電子商務)
 
 ## 📄 資料授權與引用
 
